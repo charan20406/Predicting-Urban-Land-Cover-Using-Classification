@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Urban Land Classification System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static_assets/css/style.css') }}">
+</head>
+<body style = "align-items: center;">
+    <canvas id="bg-canvas"></canvas>
+    <div class="ui-overlay">
+        <h1>🌌 Urban Land Classification System</h1>
+        <div class="section">
+            <a href="/classification"><button>Classification Mode</button></a>
+        </div>
+        <div class="section">
+            <a href="/satellite"><button>Satellite Mode</button></a>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+    <script src="{{ url_for('static', filename='static_assets/js/three-bg.js') }}"></script>
+    
+</body>
+</html>

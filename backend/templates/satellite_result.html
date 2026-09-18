@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static_assets/css/style.css') }}">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div class="ui-overlay">
+        <h2>Result</h2>
+        <h1><b>{{ prediction }}</b></h1>
+        <p>Mode: {{ mode }}</p>
+        {% if mode == "satellite" or mode == "segmentation" %}
+        <form action="/open_qgis" method="post">
+            <button type="submit">View in QGIS</button>
+        </form>
+        {% endif %}
+        <br>
+        <a href="/"><button>⬅ Back to Home</button></a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+    <script src="{{ url_for('static', filename='static_assets/js/three-bg.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+backend/.venv/
+backend/__pycache__/
+backend/data/
+backend/dataset/
+backend/models/
+backend/output/
+*.pyc
+.env
+backend/static/uploads/
